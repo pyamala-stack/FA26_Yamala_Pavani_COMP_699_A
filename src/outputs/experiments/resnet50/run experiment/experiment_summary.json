@@ -1,0 +1,10 @@
+{
+    "model_name": "densenet121",
+    "best_epoch": 2,
+    "best_val_accuracy": 0.8516377649325626,
+    "checkpoint_path": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\experiments\\densenet121\\run_20261130_103738_556924\\best_model.pth",
+    "experiment_config": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\experiments\\densenet121\\run_20261130_103738_556924\\experiment_config.json",
+    "training_history_json": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\experiments\\densenet121\\run_20261130_103738_556924\\training_history.json",
+    "training_history_csv": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\experiments\\densenet121\\run_20261130_103738_556924\\training_history.csv",
+    "device": "cpu"
+}

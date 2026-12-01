@@ -1,0 +1,23 @@
+{
+    "model_name": "densenet121",
+    "dataset_root": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\data\\lung_xray_split_clean",
+    "class_names": [
+        "Lung_Opacity",
+        "Normal",
+        "Viral Pneumonia"
+    ],
+    "num_classes": 3,
+    "image_size": 224,
+    "batch_size": 8,
+    "epochs": 2,
+    "learning_rate": 0.0001,
+    "optimizer_name": "Adam",
+    "loss_function_name": "CrossEntropyLoss",
+    "pretrained": true,
+    "freeze_backbone": true,
+    "seed": 42,
+    "deterministic": true,
+    "num_workers": 0,
+    "checkpoint_metric": "val_accuracy",
+    "checkpoint_mode": "max"
+}
