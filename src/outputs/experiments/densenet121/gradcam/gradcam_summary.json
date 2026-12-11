@@ -1,0 +1,13 @@
+{
+  "model": "densenet121",
+  "selected_images": 33,
+  "correct_predictions": 18,
+  "incorrect_predictions": 15,
+  "selection": "selected_csv",
+  "target_mode": "actual",
+  "checkpoint": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\experiments\\densenet121\\run_20261130_103738_556924\\best_model.pth",
+  "selected_csv": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\model_comparison\\run_20261130_103738_556924\\gradcam_selected_images.csv",
+  "zero_heatmaps": 0,
+  "output_directory": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\experiments\\densenet121\\run_20261130_103738_556924\\gradcam",
+  "results_csv": "D:\\Pavani\\Research Project\\Chest_Xray_Explainable_AI\\outputs\\experiments\\densenet121\\run_20261130_103738_556924\\gradcam\\gradcam_results.csv"
+}
